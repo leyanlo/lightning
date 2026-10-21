@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": "24.x"
+    "node": ">=24.22.1 <25"
   },
   "scripts": {
     "dev": "next dev --webpack",
@@ -18,8 +18,8 @@
     "test-all": "npm run format:check && npm run lint && npm run type-check && npm test && npm run build"
   },
   "dependencies": {
-    "@serwist/next": "9.5.12",
-    "next": "16.3.1",
+    "@serwist/next": "9.5.13",
+    "next": "16.4.2",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
@@ -31,15 +31,16 @@
     "@types/react": "19.2.18",
     "@types/react-dom": "19.2.4",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.3.1",
+    "eslint-config-next": "16.4.2",
     "eslint-config-prettier": "10.1.8",
     "jest": "30.4.2",
     "jest-environment-jsdom": "30.4.1",
     "prettier": "3.9.6",
-    "serwist": "9.5.12",
+    "serwist": "9.5.13",
     "typescript": "5.9.3"
   },
   "overrides": {
-    "@types/react": "19.2.18"
+    "@types/react": "19.2.18",
+    "sharp": "0.35.5"
   }
 }
